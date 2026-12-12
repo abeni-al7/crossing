@@ -26,7 +26,7 @@
 //     credentials: include      # omit | same-origin | include
 //     mode: cors                # cors | no-cors
 
-import { LineCounter, isMap, isSeq, parseDocument, type Node } from 'yaml'
+import { LineCounter, parseDocument, type Node } from 'yaml'
 
 export const INPUT_LIMIT = 200_000
 

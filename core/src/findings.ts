@@ -2,7 +2,7 @@
 // "exposed": another site can read data it should not. "broken": requests that should work fail. "note": worth knowing.
 
 import { CHROME_MAX_AGE, FIREFOX_MAX_AGE, duration } from './fetch.ts'
-import { origin, type Http, type Request, type Server, type Setup } from './config.ts'
+import { origin, type Http, type Request, type Setup } from './config.ts'
 import { regexOf } from './server.ts'
 
 export type Level = 'exposed' | 'broken' | 'note'

@@ -1,0 +1,49 @@
+:root {
+  /* The strip bay: slate board, buff request strips, blue preflight strips. */
+  --ground: #dfe1df;
+  --sheet: #fbfbf9;
+  --sheet-2: #f0f1ee;
+  --paper: #fdfcf7;
+  --rule: #c3c7c4;
+  --rule-2: #dfe1de;
+
+  --board: #2c3639;
+  --strip: #f3ead2;
+  --strip-rule: #c9bb94;
+  --pre: #dbe7ee;
+  --holder: #56666b;
+
+  --ink: #1b1f20;
+  --ink-2: #454b4c;
+  --ink-3: #5b605f;
+  --pencil: #5b605f;
+
+  /* The header band. */
+  --shell: #2c3639;
+  --shell-2: #3e4a4e;
+  --shell-tint: #e2e8e8;
+  --on-shell: #eef1f0;
+  --on-shell-2: #b9c3c3;
+
+  /* Conflict red: another site can read. Only that. */
+  --red: #c0362c;
+  --red-ink: #a12a21;
+  --red-tint: #f8e1de;
+  /* Hold amber: the browser blocked the request. Only that. */
+  --amber: #e8a33d;
+  --amber-ink: #8a5200;
+  --amber-tint: #fbebcf;
+
+  --sans: 'Sofia Sans', system-ui, sans-serif;
+  --condensed: 'Sofia Sans Condensed', 'Sofia Sans', system-ui, sans-serif;
+  --mono: 'Red Hat Mono', ui-monospace, monospace;
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
