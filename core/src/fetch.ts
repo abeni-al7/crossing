@@ -6,12 +6,18 @@ import { respond } from './server.ts'
 
 export type StepKind = 'send' | 'pass' | 'fail' | 'note'
 
+export type Check = 'Preflight' | 'Origin' | 'Credentials' | 'Method' | 'Headers'
+
 export interface Step {
   kind: StepKind
   title: string
   detail: string
   headers?: [string, string][]
+  /** On a failing step: the check that failed. */
+  check?: Check
 }
+
+const checkOf = (reason: string): Check => (reason.includes('Allow-Credentials') ? 'Credentials' : 'Origin')
 
 export type Result = 'same-origin' | 'pass' | 'blocked' | 'opaque' | 'error'
 
@@ -128,18 +134,18 @@ export function run(server: Server, req: Request): Outcome {
     if (!res) return block('No preflight response was given.', true)
     steps.push({ kind: 'note', title: `The server answers ${res.status}`, detail: '', headers: res.headers })
     if (res.status < 200 || res.status > 299) {
-      steps.push({ kind: 'fail', title: 'Preflight status is not 2xx', detail: 'The OPTIONS request has to succeed before the real one is sent.' })
+      steps.push({ kind: 'fail', check: 'Preflight', title: 'Preflight status is not 2xx', detail: 'The OPTIONS request has to succeed before the real one is sent.' })
       return block('It does not have HTTP ok status.', true)
     }
     const reason = corsCheck(res, req.from, include)
     if (reason) {
-      steps.push({ kind: 'fail', title: 'Preflight fails the origin check', detail: reason })
+      steps.push({ kind: 'fail', check: checkOf(reason), title: `Preflight fails the ${checkOf(reason).toLowerCase()} check`, detail: reason })
       return block(reason, true)
     }
     const methods = names(joined(res, 'access-control-allow-methods'))
     if (!SAFE_METHODS.includes(req.method) && !methods.includes(req.method) && !(methods.includes('*') && !include)) {
       const reason = `Method ${req.method} is not allowed by Access-Control-Allow-Methods in preflight response.`
-      steps.push({ kind: 'fail', title: `${req.method} is not in Access-Control-Allow-Methods`, detail: methods.includes('*') ? 'A * there counts only for requests without credentials.' : `Allowed: ${methods.join(', ') || 'none'}.` })
+      steps.push({ kind: 'fail', check: 'Method', title: `${req.method} is not in Access-Control-Allow-Methods`, detail: methods.includes('*') ? 'A * there counts only for requests without credentials.' : `Allowed: ${methods.join(', ') || 'none'}.` })
       return block(reason, false)
     }
     const allowed = names(joined(res, 'access-control-allow-headers')).map((h) => h.toLowerCase())
@@ -148,6 +154,7 @@ export function run(server: Server, req: Request): Outcome {
       if (allowed.includes(h) || star) continue
       steps.push({
         kind: 'fail',
+        check: 'Headers',
         title: `${h} is not in Access-Control-Allow-Headers`,
         detail: allowed.includes('*') ? (h === 'authorization' ? 'A * never covers Authorization; it has to be listed by name.' : 'A * there counts only for requests without credentials.') : `Allowed: ${allowed.join(', ') || 'none'}.`,
       })
@@ -165,7 +172,7 @@ export function run(server: Server, req: Request): Outcome {
   steps.push({ kind: 'note', title: `The server answers ${res.status}`, detail: '', headers: res.headers })
   const reason = corsCheck(res, req.from, include)
   if (reason) {
-    steps.push({ kind: 'fail', title: 'The response fails the origin check', detail: `${reason} The request reached the server and ran; only the page is kept from the answer.` })
+    steps.push({ kind: 'fail', check: checkOf(reason), title: `The response fails the ${checkOf(reason).toLowerCase()} check`, detail: `${reason} The request reached the server and ran; only the page is kept from the answer.` })
     return block(reason, false, out.preflight ? '' : " If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.")
   }
   const expose = names(joined(res, 'access-control-expose-headers')).map((h) => h.toLowerCase())

@@ -1,7 +1,7 @@
 import { forwardRef, useRef } from 'react'
 import { INPUT_LIMIT, type Problem } from '@crossing/core'
 
-export const SetupPanel = forwardRef<HTMLTextAreaElement, { value: string; problems: Problem[]; onChange: (v: string) => void }>(function SetupPanel({ value, problems, onChange }, ref) {
+export const SetupPanel = forwardRef<HTMLTextAreaElement, { value: string; problems: Problem[]; onChange: (v: string) => void; onLine: (line: number) => void }>(function SetupPanel({ value, problems, onChange, onLine }, ref) {
   const file = useRef<HTMLInputElement>(null)
   const read = async (f: File | undefined) => {
     if (!f || f.size > INPUT_LIMIT) return
@@ -34,10 +34,13 @@ export const SetupPanel = forwardRef<HTMLTextAreaElement, { value: string; probl
         </p>
         <input ref={file} type="file" accept=".yml,.yaml" hidden onChange={(e) => void read(e.target.files?.[0])} />
         {problems.length > 0 && (
-          <ul className="problems" aria-label="Problems reading the setup">
+          <ul className="problems" role="status" aria-label="Problems reading the setup">
             {problems.slice(0, 6).map((p, i) => (
               <li key={i}>
-                <span className="mono">line {p.line}</span> {p.message}
+                <button type="button" className="line-btn mono" onClick={() => onLine(p.line)}>
+                  line {p.line}
+                </button>{' '}
+                {p.message}
               </li>
             ))}
           </ul>

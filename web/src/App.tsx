@@ -132,7 +132,7 @@ export function App() {
           </p>
         )}
         <div className="col-left">
-          <SetupPanel ref={editor} value={text} problems={report.problems} onChange={edit} />
+          <SetupPanel ref={editor} value={text} problems={report.problems} onChange={edit} onLine={goToLine} />
           {example && (
             <p className="example-story">
               <FileText size={14} aria-hidden="true" /> Example with made-up domains: {example.story}

@@ -44,9 +44,9 @@ function Headers({ list }: { list: [string, string][] }) {
   )
 }
 
-function Leaf({ step, preflight }: { step: Step; preflight: boolean }) {
+function Leaf({ step }: { step: Step }) {
   return (
-    <li className={`leaf is-${step.kind}${preflight ? ' is-pre' : ''}`}>
+    <li className={`leaf is-${step.kind}`}>
       <p className="leaf-title">
         <span className="leaf-kind">{step.kind === 'send' ? 'Sent' : step.kind === 'pass' ? 'Cleared' : step.kind === 'fail' ? 'Unable' : 'Answer'}</span>
         <span className={step.kind === 'send' || step.title.startsWith('The server') ? 'mono' : ''}>{step.title}</span>
@@ -66,7 +66,9 @@ function Strip({ o, n, open, hit, onOpen }: { o: Outcome; n: number; open: boole
       <button type="button" className="strip-face" aria-expanded={open} aria-controls={`strip-steps-${n}`} onClick={onOpen}>
         <span className="strip-seq mono">{String(n).padStart(2, '0')}</span>
         <span className="strip-id">
-          <span className="callsign">{o.request.name}</span>
+          <span className="callsign" title={o.request.name}>
+            {o.request.name}
+          </span>
           <span className="route mono">
             <span className="method">{o.request.method}</span> {bare(o.request.from)} to {bare(o.request.url)}
           </span>
@@ -91,21 +93,38 @@ function Strip({ o, n, open, hit, onOpen }: { o: Outcome; n: number; open: boole
       {open && (
         <div className="strip-steps" id={`strip-steps-${n}`}>
           {o.message && (
-            <p className="console mono">
-              <span className="visually-hidden">Console message: </span>
-              {o.message}
-            </p>
+            <div className="console">
+              <p className="console-label">Browser console</p>
+              <p className="mono">{o.message}</p>
+            </div>
           )}
           {hit && (
             <p className="conflict-note">
               This request should not get through. {hit.title}.
             </p>
           )}
-          <ol className="leaves">
-            {o.steps.map((s, i) => (
-              <Leaf key={i} step={s} preflight={firstReal === -1 ? o.preflight : i < firstReal} />
-            ))}
-          </ol>
+          {o.preflight && (
+            <div className="leaf-strip is-pre">
+              <p className="leaf-strip-title">Preflight</p>
+              <ol className="leaves">
+                {(firstReal === -1 ? o.steps : o.steps.slice(0, firstReal)).map((s, i) => (
+                  <Leaf key={i} step={s} />
+                ))}
+              </ol>
+            </div>
+          )}
+          {firstReal === -1 && o.preflight ? (
+            <p className="leaf-stub">Request not sent: the browser stopped at the preflight.</p>
+          ) : (
+            <div className="leaf-strip">
+              <p className="leaf-strip-title">Request</p>
+              <ol className="leaves">
+                {(o.preflight ? o.steps.slice(firstReal) : o.steps).map((s, i) => (
+                  <Leaf key={i} step={s} />
+                ))}
+              </ol>
+            </div>
+          )}
           {o.result === 'pass' && (
             <p className="readable">
               JavaScript reads: <span className="mono">{o.readable.join(', ') || 'nothing but the body'}</span>

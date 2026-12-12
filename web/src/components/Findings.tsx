@@ -7,7 +7,7 @@ export function Findings({ report, lit, onLine }: { report: Report; lit: number 
     return (
       <section className="panel" id="findings" aria-labelledby="findings-h">
         <h2 id="findings-h" className="panel-title">
-          Setup
+          In the setup
         </h2>
         <p className="panel-intro">Nothing in the setup lets another site in or quietly breaks a request.</p>
       </section>

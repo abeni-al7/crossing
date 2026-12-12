@@ -13,16 +13,7 @@ const SAFE = ['GET', 'HEAD', 'POST']
 /** The clearance boxes on a strip, in the order the browser checks them. */
 export function boxes(o: Outcome): Box[] {
   const fail = o.steps.find((s) => s.kind === 'fail')
-  const failed = (): string => {
-    if (!fail) return ''
-    if (fail.title.startsWith('Preflight status')) return 'Preflight'
-    if (fail.title.includes('Allow-Methods')) return 'Method'
-    if (fail.title.includes('Allow-Headers')) return 'Headers'
-    if (fail.detail.includes('Allow-Credentials')) return 'Credentials'
-    if (fail.title.includes('origin check')) return 'Origin'
-    return 'Preflight'
-  }
-  const at = failed()
+  const at = fail?.check ?? ''
   const include = o.request.credentials === 'include'
   const unsafeHeaders = o.why.filter((w) => w !== o.request.method)
   const list: [string, boolean, string][] = [

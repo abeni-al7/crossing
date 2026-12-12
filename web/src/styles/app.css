@@ -592,6 +592,7 @@ a {
   *,
   *::before,
   *::after {
+    animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
   }
@@ -616,21 +617,34 @@ a {
   color: var(--red-ink);
 }
 
-/* The verdict as an overhead sign: one framed band, a heavy rule on the side that matters. */
-.verdict.is-exposed {
-  border-left: 6px solid var(--red);
+/* The verdict as an overhead sign: a framed band led by one word. */
+.verdict {
+  border: 2px solid var(--ink);
 }
 
-.verdict.is-blocked {
-  border-left: 6px solid var(--amber);
+.sign-word {
+  font-family: var(--condensed);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 600;
+  line-height: 1;
 }
 
-.verdict.is-clear {
-  border-left: 6px solid var(--board);
+.verdict.is-exposed .sign-word {
+  color: var(--red-ink);
+}
+
+.verdict.is-blocked .sign-word {
+  color: var(--amber-ink);
+}
+
+.verdict-facts dd {
+  font-family: var(--condensed);
+  font-variant-numeric: tabular-nums;
 }
 
 /* The strip bay: a slate rack holding one strip per request. */
 .bay {
+  container-type: inline-size;
   display: grid;
   gap: var(--s-2);
   margin: 0 var(--s-5) var(--s-5);
@@ -668,6 +682,11 @@ a {
   cursor: pointer;
 }
 
+.strip-face:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -4px;
+}
+
 .strip-face:hover .callsign {
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -693,7 +712,10 @@ a {
 }
 
 .callsign {
+  overflow: hidden;
   font-family: var(--condensed);
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-size: 1.0625rem;
   font-weight: 600;
   line-height: 1.25;
@@ -791,7 +813,12 @@ a {
 
 .strip.is-held .strip-result strong {
   color: var(--amber-ink);
+}
+
+/* A held strip is struck through, the way a controller strikes one. */
+.strip.is-held .callsign {
   text-decoration: line-through;
+  text-decoration-color: var(--amber);
   text-decoration-thickness: 2px;
 }
 
@@ -807,25 +834,64 @@ a {
 
 /* An opened strip: the browser's message, then the preflight strip and the request strip as leaves. */
 .strip-steps {
+  animation: slide-out 180ms var(--ease);
   display: grid;
   gap: var(--s-3);
   padding: var(--s-3) var(--s-3) var(--s-4) calc(32px + var(--s-3) * 2);
 }
 
 .console {
+  display: grid;
+  gap: var(--s-1);
   padding: var(--s-2) var(--s-3);
-  border-left: 3px solid var(--amber);
+  border: 1px solid var(--amber-ink);
   background: var(--paper);
   font-size: 0.8125rem;
   overflow-wrap: anywhere;
 }
 
+.console-label {
+  font-family: var(--condensed);
+  color: var(--amber-ink);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.strip.is-conflict .console {
+  border-color: var(--red-ink);
+}
+
 .conflict-note {
   padding: var(--s-2) var(--s-3);
-  border-left: 3px solid var(--red);
-  background: var(--paper);
+  border: 1px solid var(--red);
+  background: var(--red-tint);
   color: var(--red-ink);
   font-weight: 700;
+}
+
+/* The opened strip: a blue preflight strip, then the buff request strip, each in its holder. */
+.leaf-strip {
+  border: 1px solid var(--strip-rule);
+  border-left: 6px solid var(--holder);
+  background: var(--paper);
+}
+
+.leaf-strip.is-pre {
+  background: var(--pre);
+}
+
+.leaf-strip-title {
+  padding: var(--s-1) var(--s-3);
+  border-bottom: 1px solid var(--strip-rule);
+  font-family: var(--condensed);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.leaf-stub {
+  padding: var(--s-2) var(--s-3);
+  border: 1px dashed var(--strip-rule);
+  color: var(--pencil);
 }
 
 .leaves {
@@ -834,7 +900,6 @@ a {
   margin: 0;
   padding: 0;
   list-style: none;
-  border: 1px solid var(--strip-rule);
 }
 
 .leaf {
@@ -842,15 +907,10 @@ a {
   gap: var(--s-1);
   padding: var(--s-2) var(--s-3);
   border-top: 1px solid var(--strip-rule);
-  background: var(--paper);
 }
 
 .leaf:first-child {
   border-top: 0;
-}
-
-.leaf.is-pre {
-  background: var(--pre);
 }
 
 .leaf-title {
@@ -963,7 +1023,7 @@ a {
 }
 
 .line-btn {
-  min-height: 32px;
+  min-height: 44px;
   padding: 0 var(--s-2);
   border: 1px solid var(--ink-3);
   background: var(--sheet);
@@ -985,8 +1045,8 @@ a {
   color: var(--ink-2);
 }
 
-/* Below wide desktop the boxes move under the callsign. */
-@media (max-width: 1280px) {
+/* In a narrow bay the boxes move under the callsign and the route shows in full. */
+@container (max-width: 1100px) {
   .strip-face {
     grid-template-columns: 32px minmax(0, 1fr) auto;
   }
@@ -1035,5 +1095,17 @@ a {
 
   .strip-steps {
     padding-left: var(--s-3);
+  }
+
+  .route {
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+}
+
+@keyframes slide-out {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
   }
 }
