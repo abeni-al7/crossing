@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T19:12:59+00:00",
+  "title": "Design System: Crossing",
+  "extensions": {
+    "colorMeta": {
+      "shell": {
+        "role": "primary",
+        "displayName": "Board Slate",
+        "canonical": "#2c3639",
+        "oklch": "oklch(32.5% 0.014 218)",
+        "tonalRamp": [
+          "#050d0f",
+          "#1f282b",
+          "#3d474a",
+          "#5d686c",
+          "#808b8f",
+          "#a4b0b4",
+          "#c7d3d7",
+          "#e4f1f5"
+        ]
+      },
+      "shell-2": {
+        "role": "primary",
+        "displayName": "Slate, Lit",
+        "canonical": "#3e4a4e",
+        "oklch": "oklch(40.0% 0.017 220)",
+        "tonalRamp": [
+          "#040d10",
+          "#1d282c",
+          "#3b474b",
+          "#5c696d",
+          "#7f8c90",
+          "#a3b1b5",
+          "#c6d4d9",
+          "#e3f1f6"
+        ]
+      },
+      "shell-tint": {
+        "role": "primary",
+        "displayName": "Slate Tint",
+        "canonical": "#e2e8e8",
+        "oklch": "oklch(92.6% 0.006 197)",
+        "tonalRamp": [
+          "#080c0c",
+          "#232727",
+          "#414646",
+          "#626767",
+          "#858a8a",
+          "#a9afaf",
+          "#ccd2d2",
+          "#eaf0f0"
+        ]
+      },
+      "on-shell": {
+        "role": "primary",
+        "displayName": "Band Lettering",
+        "canonical": "#eef1f0",
+        "oklch": "oklch(95.6% 0.003 174)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#252726",
+          "#434645",
+          "#646766",
+          "#878a89",
+          "#acafae",
+          "#cfd2d1",
+          "#ecefee"
+        ]
+      },
+      "on-shell-2": {
+        "role": "primary",
+        "displayName": "Band Lettering, Dim",
+        "canonical": "#b9c3c3",
+        "oklch": "oklch(80.9% 0.011 197)",
+        "tonalRamp": [
+          "#060d0d",
+          "#202828",
+          "#3e4747",
+          "#5f6868",
+          "#828b8b",
+          "#a6b0b0",
+          "#c9d3d3",
+          "#e6f1f1"
+        ]
+      },
+      "board": {
+        "role": "primary",
+        "displayName": "Strip Board",
+        "canonical": "#2c3639",
+        "oklch": "oklch(32.5% 0.014 218)",
+        "tonalRamp": [
+          "#050d0f",
+          "#1f282b",
+          "#3d474a",
+          "#5d686c",
+          "#808b8f",
+          "#a4b0b4",
+          "#c7d3d7",
+          "#e4f1f5"
+        ]
+      },
+      "strip": {
+        "role": "neutral",
+        "displayName": "Request Strip Buff",
+        "canonical": "#f3ead2",
+        "oklch": "oklch(93.8% 0.033 90)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#2a261c",
+          "#4a4536",
+          "#6d6652",
+          "#908976",
+          "#b3ae9e",
+          "#d5d1c5",
+          "#f2eee5"
+        ]
+      },
+      "strip-rule": {
+        "role": "neutral",
+        "displayName": "Strip Rule",
+        "canonical": "#c9bb94",
+        "oklch": "oklch(79.4% 0.055 91)",
+        "tonalRamp": [
+          "#0e0b03",
+          "#2c2614",
+          "#4d442b",
+          "#716543",
+          "#948868",
+          "#b7ad93",
+          "#d8d1bc",
+          "#f4eedf"
+        ]
+      },
+      "pre": {
+        "role": "neutral",
+        "displayName": "Preflight Blue",
+        "canonical": "#dbe7ee",
+        "oklch": "oklch(92.1% 0.016 233)",
+        "tonalRamp": [
+          "#050c11",
+          "#1f282d",
+          "#3d474c",
+          "#5d686e",
+          "#808b91",
+          "#a4b0b7",
+          "#c7d3da",
+          "#e5f1f8"
+        ]
+      },
+      "holder": {
+        "role": "neutral",
+        "displayName": "Holder Slate",
+        "canonical": "#56666b",
+        "oklch": "oklch(49.9% 0.021 219)",
+        "tonalRamp": [
+          "#080c0d",
+          "#20282a",
+          "#3c474b",
+          "#5a696e",
+          "#7d8c91",
+          "#a4b0b4",
+          "#cad3d6",
+          "#e9f0f2"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Conflict Red",
+        "canonical": "#c0362c",
+        "oklch": "oklch(54.0% 0.176 29)",
+        "tonalRamp": [
+          "#200000",
+          "#4c0705",
+          "#7d1c16",
+          "#b13228",
+          "#d65e51",
+          "#f18f81",
+          "#ffbaaf",
+          "#ffded5"
+        ]
+      },
+      "red-ink": {
+        "role": "secondary",
+        "displayName": "Conflict Red Ink",
+        "canonical": "#a12a21",
+        "oklch": "oklch(47.2% 0.157 29)",
+        "tonalRamp": [
+          "#1e0000",
+          "#490e0a",
+          "#78241c",
+          "#aa3c31",
+          "#cf6557",
+          "#eb9386",
+          "#ffbdb3",
+          "#ffe0d8"
+        ]
+      },
+      "red-tint": {
+        "role": "secondary",
+        "displayName": "Conflict Red Tint",
+        "canonical": "#f8e1de",
+        "oklch": "oklch(92.8% 0.026 27)",
+        "tonalRamp": [
+          "#0f0a09",
+          "#2d2423",
+          "#4f413f",
+          "#73615f",
+          "#968482",
+          "#b9aaa8",
+          "#dacecc",
+          "#f5eceb"
+        ]
+      },
+      "amber": {
+        "role": "tertiary",
+        "displayName": "Hold Amber",
+        "canonical": "#e8a33d",
+        "oklch": "oklch(76.5% 0.140 73)",
+        "tonalRamp": [
+          "#180600",
+          "#3d1e00",
+          "#663900",
+          "#925700",
+          "#b67c22",
+          "#d3a467",
+          "#efca9c",
+          "#ffeac8"
+        ]
+      },
+      "amber-ink": {
+        "role": "tertiary",
+        "displayName": "Hold Amber Ink",
+        "canonical": "#8a5200",
+        "oklch": "oklch(49.2% 0.110 66)",
+        "tonalRamp": [
+          "#160700",
+          "#3a1f00",
+          "#623b07",
+          "#8d5818",
+          "#b17d46",
+          "#cfa57b",
+          "#eccaaa",
+          "#ffead2"
+        ]
+      },
+      "amber-tint": {
+        "role": "tertiary",
+        "displayName": "Hold Amber Tint",
+        "canonical": "#fbebcf",
+        "oklch": "oklch(94.6% 0.041 82)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#2c2519",
+          "#4d4432",
+          "#71644d",
+          "#948771",
+          "#b7ad9a",
+          "#d8d0c2",
+          "#f4eee3"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#dfe1df",
+        "oklch": "oklch(90.8% 0.003 146)",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#252725",
+          "#444544",
+          "#656765",
+          "#888a88",
+          "#acaeac",
+          "#cfd1cf",
+          "#edefed"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "#fbfbf9",
+        "oklch": "oklch(98.8% 0.003 106)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262625",
+          "#454543",
+          "#666664",
+          "#898987",
+          "#aeaeac",
+          "#d1d1cf",
+          "#eeeeec"
+        ]
+      },
+      "sheet-2": {
+        "role": "neutral",
+        "displayName": "Sheet, Shaded",
+        "canonical": "#f0f1ee",
+        "oklch": "oklch(95.7% 0.004 122)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262725",
+          "#454543",
+          "#666664",
+          "#898987",
+          "#adaeab",
+          "#d0d1ce",
+          "#eeefec"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Strip Paper",
+        "canonical": "#fdfcf7",
+        "oklch": "oklch(99.0% 0.007 97)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272623",
+          "#464541",
+          "#676662",
+          "#8a8985",
+          "#afaea9",
+          "#d2d1cc",
+          "#efeeea"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#c3c7c4",
+        "oklch": "oklch(82.6% 0.006 154)",
+        "tonalRamp": [
+          "#090c0a",
+          "#242725",
+          "#434643",
+          "#646764",
+          "#868a87",
+          "#abafac",
+          "#ced2cf",
+          "#ebf0ed"
+        ]
+      },
+      "rule-2": {
+        "role": "neutral",
+        "displayName": "Faint Rule",
+        "canonical": "#dfe1de",
+        "oklch": "oklch(90.7% 0.005 135)",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#252725",
+          "#444643",
+          "#656764",
+          "#888a87",
+          "#adaeac",
+          "#d0d2cf",
+          "#edefec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1b1f20",
+        "oklch": "oklch(23.6% 0.006 214)",
+        "tonalRamp": [
+          "#080c0d",
+          "#232728",
+          "#414647",
+          "#626768",
+          "#858a8b",
+          "#aaafb0",
+          "#cdd2d3",
+          "#eaf0f1"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink, Second",
+        "canonical": "#454b4c",
+        "oklch": "oklch(40.8% 0.008 209)",
+        "tonalRamp": [
+          "#070c0d",
+          "#222828",
+          "#404647",
+          "#616768",
+          "#848b8c",
+          "#a8afb1",
+          "#cbd2d4",
+          "#e9f0f1"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink, Third",
+        "canonical": "#5b605f",
+        "oklch": "oklch(48.4% 0.006 183)",
+        "tonalRamp": [
+          "#080c0b",
+          "#232727",
+          "#414645",
+          "#626766",
+          "#858a89",
+          "#aaafae",
+          "#cdd2d1",
+          "#eaf0ef"
+        ]
+      },
+      "pencil": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "#5b605f",
+        "oklch": "oklch(48.4% 0.006 183)",
+        "tonalRamp": [
+          "#080c0b",
+          "#232727",
+          "#414645",
+          "#626766",
+          "#858a89",
+          "#aaafae",
+          "#cdd2d1",
+          "#eaf0ef"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "sign": {
+        "displayName": "Sign",
+        "purpose": "The verdict's one word: Exposed, Held or Clear."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "The verdict sentence only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Crossing\" in the header; the empty-state heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Panel titles."
+      },
+      "result": {
+        "displayName": "Result",
+        "purpose": "The result word on a strip and the verdict counts."
+      },
+      "callsign": {
+        "displayName": "Callsign",
+        "purpose": "The request's name on a strip."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, tabular numerals."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Hints, example story, problems, citation summaries, footer."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Every button; tabs at 1rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Examples menu descriptions; leaf-strip titles in Condensed 600."
+      },
+      "field": {
+        "displayName": "Field",
+        "purpose": "Clearance box labels; step kinds and the console label at 0.8125rem."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "The setup textarea, console messages, wire-quoting step titles, inline code."
+      },
+      "data-small": {
+        "displayName": "Data Small",
+        "purpose": "Routes, sequence numbers, header lists, line buttons, finding numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tab-selected-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "The 3px ink rule on top of the selected tab. A rule, not elevation; the only box-shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve, token --ease."
+      },
+      {
+        "name": "state-change",
+        "value": "160ms",
+        "purpose": "Background and border colour changes on buttons. Nothing moves."
+      },
+      {
+        "name": "strip-open",
+        "value": "slide-out 180ms var(--ease): opacity 0 and translateY(-6px) to rest",
+        "purpose": "An opened strip's steps sliding out of the face."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition none",
+        "purpose": "prefers-reduced-motion: reduce removes every animation and transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "bay-narrow",
+        "value": "1100px (container, the bay)",
+        "purpose": "Clearance boxes drop to a second row under the callsign."
+      },
+      {
+        "name": "one-column",
+        "value": "900px",
+        "purpose": "Work area becomes one column, reading first."
+      },
+      {
+        "name": "phone",
+        "value": "760px",
+        "purpose": "Header wraps, 12px page padding, 16px panel sides, boxes in a 3 by 2 grid, route wraps."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bar Button",
+      "kind": "button",
+      "refersTo": "button-bar",
+      "description": "Header actions on the slate band: Examples, Share, Explain, each with a 16px stroke icon.",
+      "html": "<div class=\"ds-band\"><button class=\"ds-btn ds-btn-bar\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Share</button></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--shell,#2c3639);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-band{background:var(--shell,#2c3639);padding:8px;}.ds-btn-bar{border-color:var(--on-shell-2,#b9c3c3);color:var(--on-shell,#eef1f0);}.ds-btn-bar:hover:not(:disabled){background:var(--shell-2,#3e4a4e);}.ds-btn-bar:focus-visible{outline-color:var(--on-shell,#eef1f0);}"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "The primary action inside a panel: Make a link, Copy link, Explain this setup.",
+      "html": "<button class=\"ds-btn ds-btn-ink\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 17H7A5 5 0 0 1 7 7h2\"/><path d=\"M15 7h2a5 5 0 1 1 0 10h-2\"/><line x1=\"8\" x2=\"16\" y1=\"12\" y2=\"12\"/></svg> Make a link</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid transparent;border-radius:0;background:none;color:inherit;font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);font-weight:700;font-size:0.9375rem;line-height:1;cursor:pointer;transition:background-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1)),border-color 160ms var(--ease,cubic-bezier(0.16,1,0.3,1));}.ds-btn:focus-visible{outline:2px solid var(--shell,#2c3639);outline-offset:2px;}.ds-btn:disabled{opacity:.55;cursor:not-allowed;}.ds-btn-ink{background:var(--ink,#1b1f20);color:var(--sheet,#fbfbf9);}.ds-btn-ink:hover:not(:disabled){background:var(--shell,#2c3639);}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "line-button",
+      "description": "Selects a line of the setup from a finding or a problem.",
+      "html": "<button class=\"ds-line\">line 5</button>",
+      "css": ".ds-line{min-height:44px;padding:0 8px;border:1px solid var(--ink-3,#5b605f);border-radius:0;background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);font:400 0.75rem var(--mono,'Red Hat Mono',ui-monospace,monospace);cursor:pointer;}.ds-line:hover{border-color:var(--ink,#1b1f20);}.ds-line:focus-visible{outline:2px solid var(--shell,#2c3639);outline-offset:2px;}"
+    },
+    {
+      "name": "Setup Panel",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "A sheet panel with a headline title strip and the mono setup textarea.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Setup</h2><div class=\"ds-panel-body\"><textarea class=\"ds-code\" spellcheck=\"false\">server:\n  origins:\n    - https://app.example.com\n  credentials: false</textarea><p class=\"ds-hint\">YAML with a <span class=\"ds-mono\">server:</span> section and a <span class=\"ds-mono\">requests:</span> list.</p></div></section>",
+      "css": ".ds-panel{border:1px solid var(--rule,#c3c7c4);background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-panel-title{margin:0;padding:12px 24px;border-bottom:1px solid var(--rule,#c3c7c4);background:var(--sheet-2,#f0f1ee);font-size:1.1875rem;font-weight:700;line-height:1.3;}.ds-panel-body{display:grid;gap:12px;padding:16px 24px 24px;}.ds-code{width:100%;height:160px;padding:12px;border:1px solid var(--ink-3,#5b605f);border-radius:0;background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);font:400 0.8125rem/1.6 var(--mono,'Red Hat Mono',ui-monospace,monospace);resize:vertical;white-space:pre;}.ds-code:focus{border-color:var(--ink,#1b1f20);outline:none;}.ds-hint{margin:0;color:var(--ink-2,#454b4c);font-size:0.9375rem;}.ds-mono{font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;}"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab-selected",
+      "description": "Share and Explain: two full-width tabs, the selected one marked by a 3px inset ink rule on top.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\" class=\"is-on\">Share</button><button role=\"tab\" aria-selected=\"false\">Explain</button></div>",
+      "css": ".ds-tabs{display:flex;border:1px solid var(--rule,#c3c7c4);background:var(--sheet,#fbfbf9);}.ds-tabs button{flex:1;min-height:44px;border:0;border-radius:0;background:var(--sheet-2,#f0f1ee);color:var(--ink-2,#454b4c);font:700 1rem var(--sans,'Sofia Sans',system-ui,sans-serif);cursor:pointer;}.ds-tabs button+button{border-left:1px solid var(--rule,#c3c7c4);}.ds-tabs button.is-on{background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);box-shadow:inset 0 3px 0 var(--ink,#1b1f20);}.ds-tabs button:focus-visible{outline:2px solid var(--shell,#2c3639);outline-offset:-2px;}"
+    },
+    {
+      "name": "Verdict Band",
+      "kind": "card",
+      "refersTo": "verdict-band",
+      "description": "The overhead sign: a 2px ink frame, one condensed word, the verdict sentence and three counts.",
+      "html": "<section class=\"ds-verdict is-exposed\"><div class=\"ds-vtext\"><p class=\"ds-sign\" aria-hidden=\"true\">Exposed</p><h2>Other sites can read what they should not</h2><p>The setup lets an origin you do not control read responses.</p></div><dl class=\"ds-facts\"><div><dd>2</dd><dt>Requests cleared</dt></div><div class=\"has-held\"><dd>1</dd><dt>Request blocked</dt></div><div class=\"has-conflict\"><dd>2</dd><dt>Ways other sites get in</dt></div></dl></section>",
+      "css": ".ds-verdict{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);border:2px solid var(--ink,#1b1f20);background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-vtext{display:grid;align-content:center;gap:8px;padding:24px;}.ds-vtext h2{margin:0;font-size:clamp(1.5rem,1.1rem + 1vw,2.125rem);line-height:1.15;text-wrap:balance;}.ds-vtext p{margin:0;color:var(--ink-2,#454b4c);}.ds-sign{color:var(--ink,#1b1f20);font:600 clamp(2.5rem,4vw,3.5rem)/1 var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-verdict.is-exposed .ds-sign{color:var(--red-ink,#a12a21);}.ds-verdict.is-blocked .ds-sign{color:var(--amber-ink,#8a5200);}.ds-facts{display:grid;align-content:center;margin:0;padding:12px 24px;border-left:1px solid var(--rule,#c3c7c4);}.ds-facts div{display:flex;align-items:baseline;gap:12px;padding:8px 0;border-bottom:1px solid var(--rule-2,#dfe1de);}.ds-facts div:last-child{border-bottom:0;}.ds-facts dt{color:var(--ink-2,#454b4c);}.ds-facts dd{min-width:3ch;margin:0;font:600 1.1875rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);text-align:right;}.ds-facts .has-held dd{color:var(--amber-ink,#8a5200);}.ds-facts .has-conflict dd{color:var(--red-ink,#a12a21);}"
+    },
+    {
+      "name": "Strip Bay",
+      "kind": "custom",
+      "refersTo": "strip",
+      "description": "The signature: a slate board racking one buff strip per request, holder edge by state, six clearance boxes, the result word.",
+      "html": "<ol class=\"ds-bay\"><li class=\"ds-strip is-held\"><button class=\"ds-strip-face\" aria-expanded=\"false\"><span class=\"ds-seq\">01</span><span class=\"ds-id\"><span class=\"ds-callsign\">Save settings</span><span class=\"ds-route\"><b>PUT</b> app.example.com to api.example.com/settings</span></span><span class=\"ds-result\"><strong>Unable</strong></span><span class=\"ds-boxes\"><span class=\"ds-box \"><span class=\"ds-box-label\">Preflight</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4\"/></svg><span>sent</span></span></span><span class=\"ds-box \"><span class=\"ds-box-label\">Origin</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4\"/></svg><span></span></span></span><span class=\"ds-box is-fail\"><span class=\"ds-box-label\">Credentials</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3.5 3.5 L12.5 12.5 M12.5 3.5 L3.5 12.5\"/></svg><span>unable</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Method</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>skipped</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Headers</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>skipped</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Readable</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>no</span></span></span></span></button></li><li class=\"ds-strip is-clear\"><button class=\"ds-strip-face\" aria-expanded=\"false\"><span class=\"ds-seq\">02</span><span class=\"ds-id\"><span class=\"ds-callsign\">Load public stats</span><span class=\"ds-route\"><b>GET</b> app.example.com to api.example.com/stats</span></span><span class=\"ds-result\"><strong>Cleared</strong></span><span class=\"ds-boxes\"><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Preflight</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>none</span></span></span><span class=\"ds-box \"><span class=\"ds-box-label\">Origin</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4\"/></svg><span></span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Credentials</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>none</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Method</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>simple</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Headers</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>simple</span></span></span><span class=\"ds-box \"><span class=\"ds-box-label\">Readable</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4 M3 14.5 L13 14.5\"/></svg><span>2 hidden</span></span></span></span></button></li><li class=\"ds-strip is-conflict\"><button class=\"ds-strip-face\" aria-expanded=\"false\"><span class=\"ds-seq\">03</span><span class=\"ds-id\"><span class=\"ds-callsign\">A look-alike domain reads the stats</span><span class=\"ds-route\"><b>GET</b> evil-example.com to api.example.com/stats</span></span><span class=\"ds-result\"><strong>Cleared</strong><span class=\"ds-flaw\">through a flaw</span></span><span class=\"ds-boxes\"><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Preflight</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>none</span></span></span><span class=\"ds-box \"><span class=\"ds-box-label\">Origin</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4\"/></svg><span></span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Credentials</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>none</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Method</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>simple</span></span></span><span class=\"ds-box is-skip\"><span class=\"ds-box-label\">Headers</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 8 L12 8\"/></svg><span>simple</span></span></span><span class=\"ds-box \"><span class=\"ds-box-label\">Readable</span><span class=\"ds-box-mark\"><svg class=\"ds-glyph\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 8.5 L6.5 12 L13 4 M3 14.5 L13 14.5\"/></svg><span>2 hidden</span></span></span></span></button></li></ol>",
+      "css": ".ds-bay{display:grid;gap:8px;margin:0;padding:12px;list-style:none;background:var(--board,#2c3639);font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-strip{border-left:6px solid var(--holder,#56666b);background:var(--strip,#f3ead2);}.ds-strip.is-held{border-left-color:var(--amber,#e8a33d);}.ds-strip.is-conflict{border-left-color:var(--red,#c0362c);}.ds-strip-face{display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;min-height:64px;padding:8px 12px;border:0;background:none;color:var(--ink,#1b1f20);font:inherit;text-align:left;cursor:pointer;}.ds-strip-face:focus-visible{outline:2px solid var(--ink,#1b1f20);outline-offset:-4px;}.ds-strip-face:hover .ds-callsign{text-decoration:underline;text-underline-offset:3px;}.ds-seq{grid-row:1/3;align-self:stretch;display:grid;place-items:center;border-right:1px solid var(--strip-rule,#c9bb94);color:var(--pencil,#5b605f);font:400 0.75rem var(--mono,'Red Hat Mono',ui-monospace,monospace);}.ds-id{display:grid;gap:2px;min-width:0;}.ds-callsign{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:600 1.0625rem/1.25 var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-route{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--ink-2,#454b4c);font:400 0.75rem var(--mono,'Red Hat Mono',ui-monospace,monospace);}.ds-route b{color:var(--ink,#1b1f20);}.ds-strip.is-held .ds-callsign{text-decoration:line-through;text-decoration-color:var(--amber,#e8a33d);text-decoration-thickness:2px;}.ds-result{display:grid;justify-items:end;min-width:96px;}.ds-result strong{font:600 1.1875rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-strip.is-held .ds-result strong{color:var(--amber-ink,#8a5200);}.ds-strip.is-conflict .ds-result strong,.ds-flaw{color:var(--red-ink,#a12a21);}.ds-flaw{font-size:0.75rem;font-weight:700;}.ds-boxes{grid-column:2/-1;grid-row:2;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--strip-rule,#c9bb94);}.ds-box{display:grid;gap:2px;min-height:48px;padding:4px 6px;border-left:1px solid var(--strip-rule,#c9bb94);}.ds-box:first-child{border-left:0;}.ds-box-label{color:var(--ink-2,#454b4c);font:600 0.75rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-box-mark{display:flex;align-items:center;gap:4px;min-width:0;font-size:0.75rem;}.ds-glyph{flex:none;width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;}.ds-box.is-skip{color:var(--pencil,#5b605f);}.ds-box.is-fail{background:var(--amber-tint,#fbebcf);color:var(--amber-ink,#8a5200);font-weight:700;}"
+    },
+    {
+      "name": "Opened Strip Leaves",
+      "kind": "custom",
+      "refersTo": "leaf-strip-preflight",
+      "description": "What slides out of an opened strip: the browser console box, then the pale blue preflight leaf and the paper request leaf.",
+      "html": "<div class=\"ds-steps\"><div class=\"ds-console\"><p class=\"ds-console-label\">Browser console</p><p class=\"ds-mono\">Access to fetch at 'https://api.example.com/settings' from origin 'https://app.example.com' has been blocked by CORS policy.</p></div><div class=\"ds-leaf-strip is-pre\"><p class=\"ds-leaf-title\">Preflight</p><ol class=\"ds-leaves\"><li><p class=\"ds-leaf-head\"><span class=\"ds-kind\">Sent</span><span class=\"ds-mono\">Preflight: OPTIONS https://api.example.com/settings</span></p><dl class=\"ds-hdrs\"><div><dt>origin:</dt><dd>https://app.example.com</dd></div></dl></li><li class=\"is-fail\"><p class=\"ds-leaf-head\"><span class=\"ds-kind\">Unable</span><span>Preflight fails the credentials check</span></p></li></ol></div><p class=\"ds-stub\">Request not sent: the browser stopped at the preflight.</p></div>",
+      "css": ".ds-steps{display:grid;gap:12px;padding:12px;background:var(--strip,#f3ead2);border-left:6px solid var(--amber,#e8a33d);color:var(--ink,#1b1f20);font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-steps p{margin:0;}.ds-mono{font-family:var(--mono,'Red Hat Mono',ui-monospace,monospace);font-size:0.8125rem;}.ds-console{display:grid;gap:4px;padding:8px 12px;border:1px solid var(--amber-ink,#8a5200);background:var(--paper,#fdfcf7);font-size:0.8125rem;}.ds-console-label{color:var(--amber-ink,#8a5200);font:600 0.8125rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-leaf-strip{border:1px solid var(--strip-rule,#c9bb94);border-left:6px solid var(--holder,#56666b);background:var(--paper,#fdfcf7);}.ds-leaf-strip.is-pre{background:var(--pre,#dbe7ee);}.ds-leaf-title{padding:4px 12px;border-bottom:1px solid var(--strip-rule,#c9bb94);font:600 0.875rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.ds-leaves{margin:0;padding:0;list-style:none;}.ds-leaves li{display:grid;gap:4px;padding:8px 12px;border-top:1px solid var(--strip-rule,#c9bb94);}.ds-leaves li:first-child{border-top:0;}.ds-leaf-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-weight:700;}.ds-kind{min-width:64px;color:var(--ink-2,#454b4c);font:600 0.8125rem var(--condensed,'Sofia Sans Condensed','Sofia Sans',system-ui,sans-serif);}.is-fail .ds-kind{color:var(--amber-ink,#8a5200);}.ds-hdrs{margin:0;font:400 0.75rem var(--mono,'Red Hat Mono',ui-monospace,monospace);}.ds-hdrs div{display:flex;gap:8px;}.ds-hdrs dt{color:var(--ink-2,#454b4c);}.ds-hdrs dd{margin:0;}.ds-stub{padding:8px 12px;border:1px dashed var(--strip-rule,#c9bb94);color:var(--pencil,#5b605f);}"
+    },
+    {
+      "name": "Grade Tag",
+      "kind": "chip",
+      "refersTo": "grade-exposed",
+      "description": "A finding's grade in words: filled red when other sites get in, amber outline when good requests fail, rule outline when worth knowing.",
+      "html": "<p class=\"ds-grades\"><span class=\"ds-grade ds-grade-exposed\">Other sites get in</span><span class=\"ds-grade ds-grade-broken\">Good requests fail</span><span class=\"ds-grade ds-grade-note\">Worth knowing</span></p>",
+      "css": ".ds-grades{display:flex;flex-wrap:wrap;gap:8px;margin:0;font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-grade{padding:0 8px;border:1px solid var(--ink,#1b1f20);border-radius:0;font-size:0.8125rem;font-weight:700;line-height:1.5;}.ds-grade-exposed{border-color:var(--red,#c0362c);background:var(--red,#c0362c);color:var(--paper,#fdfcf7);}.ds-grade-broken{border-color:var(--amber-ink,#8a5200);color:var(--amber-ink,#8a5200);}.ds-grade-note{border-color:var(--rule,#c3c7c4);color:var(--ink-2,#454b4c);}"
+    },
+    {
+      "name": "Examples Menu",
+      "kind": "nav",
+      "refersTo": "menu",
+      "description": "The Examples dropdown under the band: a sheet with a 1px ink border, a bold title over a one-line story per item.",
+      "html": "<ul class=\"ds-menu\"><li><button><strong>Cookie session, loose pattern</strong><span>Cookies are not allowed, so saving fails.</span></button></li><li><button><strong>Reflected origin</strong><span>Any origin is echoed back with credentials.</span></button></li></ul>",
+      "css": ".ds-menu{width:min(380px,90vw);margin:0;padding:4px 0;list-style:none;border:1px solid var(--ink,#1b1f20);background:var(--sheet,#fbfbf9);color:var(--ink,#1b1f20);font-family:var(--sans,'Sofia Sans',system-ui,sans-serif);}.ds-menu button{display:grid;gap:4px;width:100%;padding:12px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;}.ds-menu button span{color:var(--ink-2,#454b4c);font-size:0.875rem;}.ds-menu button:hover,.ds-menu button:focus-visible{background:var(--shell-tint,#e2e8e8);}.ds-menu button:focus-visible{outline:2px solid var(--shell,#2c3639);outline-offset:-2px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Strip Bay",
+    "overview": "Crossing treats a cross-origin request as a flight that needs clearance to land on another origin, and the browser as the controller who holds it, asks the destination first when it must, checks each answer, and either clears it or marks it unable. The page is a controller's position. A slate header band runs across the top; below it lies a pale grey ground with white sheet panels in 1px rules. The working instrument is the strip bay: a slate board holding one buff strip per request in a vertical rack, each strip seated in a coloured holder edge, numbered, named with its callsign, routed \"origin to URL\" in mono, and ruled into six clearance boxes (Preflight, Origin, Credentials, Method, Headers, Readable) that are marked as the browser works through them. Opening a strip slides out its steps as a pale blue preflight strip and a buff request strip.\n\nThe world is board, strip and ink. Sentences are Sofia Sans; the printed fields of a strip (callsign, box labels, result word, the verdict's one big sign word and its counts) are Sofia Sans Condensed; everything copied from HTTP or the browser (headers, origins, URLs, methods, console messages, line numbers) is Red Hat Mono. The page is dense and operational and recomputes as the engineer types. It refuses the category default for CORS: a console-log list of red error lines. Nothing in Crossing is green; a cleared request is plain ink with a check stroke.\n\nColour is a two-owner vocabulary. Hold amber belongs to requests the browser blocked: the holder of a held strip, its strike, the unable box, the console frame. Conflict red belongs to exposure, a request from another site cleared through a flaw in the setup. Everything else is ink on paper, sheet and slate, and every coloured state also says its word.",
+    "keyCharacteristics": [
+      "Slate header band and slate strip board; pale grey ground; white sheet panels with 1px rules; square corners everywhere.",
+      "The strip bay: buff strips in 6px holder edges, a sequence number in a ruled stub, a callsign, a mono route and a strict grid of six clearance boxes.",
+      "Two owned colours (amber for held, red for another site getting in), each always beside a word.",
+      "Three faces with fixed roles: Sofia Sans for sentences, Sofia Sans Condensed for strip fields and the sign, Red Hat Mono for anything copied from the wire.",
+      "Rank carried by weight, the 2px ink frame of the verdict and the slate board, not by shadow.",
+      "No shadows, no gradients, no rounded corners, no green."
+    ],
+    "rules": [
+      {
+        "name": "The Hold Amber Rule",
+        "body": "Amber means the browser blocked the request: a held holder, the strike, an unable box, the console frame, the \"Held\" sign, the blocked count and the \"Good requests fail\" tag. It is never a warning tint, a hover or a highlight.",
+        "section": "colors"
+      },
+      {
+        "name": "The Conflict Red Rule",
+        "body": "Red means another site can read what it should not: a conflict holder, \"Cleared through a flaw\", the conflict note, the \"Exposed\" sign, the exposure count and the \"Other sites get in\" tag. A blocked request is never red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Word Beside It Rule",
+        "body": "No colour tells a state alone. Every box carries a glyph, a note and a hidden word (cleared, unable, not needed, not reached, partly); every strip says its result; every finding carries its grade in words; every verdict count has its label.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "Cleared is ink with a check stroke. Nothing in Crossing is green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Off The Wire Rule",
+        "body": "Anything copied from HTTP or the browser (a header, origin, URL, method, console message or line number) is Red Hat Mono; every sentence Crossing writes is Sofia Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Field Rule",
+        "body": "Sofia Sans Condensed is for the fields of a strip and the verdict sign: callsign, box labels, step kinds, leaf titles, result words and counts. It is only ever set at 600, the one weight loaded; it never sets a sentence.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Rack Rule",
+        "body": "Every request gets the same strip: same holder, same stub, same six boxes in the same order (the order the browser checks), so the rack reads down at a glance and an amber or red holder stands out of the column.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hinged Leaf Rule",
+        "body": "Detail opens inside the strip, never on another page or in a dialog: the browser's message first, then the preflight leaf, then the request leaf (or a dashed stub saying it was not sent).",
+        "section": "layout"
+      },
+      {
+        "name": "The On The Board Rule",
+        "body": "Nothing floats. A strip is promoted by its holder colour, a panel by its frame, never by shadow or lift.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Strip Holder Rule",
+        "body": "State on a strip lives in the 6px left holder and the result word, never in the strip's buff fill; only an unable box takes a tint.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** give every request one strip with the same 6px holder, 32px numbered stub, callsign, mono route and the six clearance boxes in the browser's order.",
+      "**Do** keep amber for blocked and red for another site getting in, and put the word (\"Unable\", \"Held\", \"through a flaw\", \"Other sites get in\") beside every use.",
+      "**Do** set anything copied from HTTP or the browser in Red Hat Mono, a step below the surrounding text.",
+      "**Do** set strip fields and the verdict sign in Sofia Sans Condensed at 600 only.",
+      "**Do** open detail inside the strip as leaf strips: pale blue for the preflight, paper for the request.",
+      "**Do** keep every corner square, every rule 1px (2px for the verdict frame and the held strike) and every holder 6px.",
+      "**Do** keep controls at a 44px minimum height and the inputs' third-ink border."
+    ],
+    "donts": [
+      "**Don't** use green, or any colour, for cleared: cleared is ink with a check stroke.",
+      "**Don't** use amber or red for errors, warnings, hovers, focus or emphasis; problems and errors are ink in an ink-framed box.",
+      "**Don't** add shadows, gradients or rounded corners; the one inset 3px rule on the selected tab is a rule.",
+      "**Don't** render the reading as a console-style list of red error lines.",
+      "**Don't** tint a whole strip to show its state; state lives in the holder, the strike, the unable box and the result word.",
+      "**Don't** open strip detail in a dialog or another page."
+    ]
+  }
+}

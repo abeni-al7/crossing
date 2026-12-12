@@ -14,6 +14,8 @@ function exampleFromUrl(): string | null {
   return EXAMPLES.some((e) => e.id === id) ? id : null
 }
 
+const smooth = (): ScrollBehavior => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth')
+
 export function App() {
   const shared = location.hash.startsWith('#c=')
   const startId = exampleFromUrl() ?? (shared ? null : FIRST.id)
@@ -64,7 +66,7 @@ export function App() {
 
   const cite = useCallback((n: number) => {
     setLit(n)
-    requestAnimationFrame(() => document.getElementById(`finding-${n}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }))
+    requestAnimationFrame(() => document.getElementById(`finding-${n}`)?.scrollIntoView({ behavior: smooth(), block: 'center' }))
   }, [])
 
   const goToLine = (line: number) => {
@@ -75,12 +77,12 @@ export function App() {
     el.focus({ preventScroll: true })
     el.setSelectionRange(start, start + (lines[line - 1]?.length ?? 0))
     el.scrollTop = Math.max(0, (line - 4) * parseFloat(getComputedStyle(el).lineHeight))
-    el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    el.scrollIntoView({ behavior: smooth(), block: 'center' })
   }
 
   const openTab = (t: 'share' | 'explain') => {
     setTab(t)
-    tabsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    tabsRef.current?.scrollIntoView({ behavior: smooth(), block: 'start' })
   }
 
   const example = EXAMPLES.find((e) => e.id === exampleId)
